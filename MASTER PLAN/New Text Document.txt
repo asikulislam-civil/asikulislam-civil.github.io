@@ -1,0 +1,39 @@
+PORTFOLIO PROJECT 01
+LAKEFRONT CITY
+Modern Integrated Township Development
+MASTER PLANNING · URBAN DESIGN · 3D VISUALIZATION
+
+AUTO CAD | SKETCHUP
+
+
+
+
+
+
+# Modern Lakefront Integrated Township Master Plan
+
+**Project Type:** Urban Planning & Master Plan Design  
+**Project Status:** Work in Progress  
+**Software Used:** AutoCAD & SketchUp
+
+### Project Overview
+A modern integrated township master plan designed with a focus on sustainable urban development, organized residential communities, commercial facilities, and recreational spaces.
+
+The planning concept features a central artificial lake surrounded by a curved residential road network, creating an attractive and well-connected urban environment.
+
+### Key Design Features
+- Central Lake and Waterfront Landscape
+- Organized Residential Building Zones
+- Commercial and Shopping Areas
+- High-Rise Development Zone
+- Landscaped Green Spaces and Parks
+- Internal Road Network and Circulation
+- Bridge and Culvert Connections
+- Highway and Flyover Connectivity
+- Integrated Urban Infrastructure
+
+### Design Objective
+To create a modern, functional, and visually attractive township that combines residential living, commercial activities, transportation facilities, and natural landscapes within a well-organized master plan.
+
+### Design & Development
+The initial master plan was developed in AutoCAD, followed by 3D modeling and spatial visualization in SketchUp.
